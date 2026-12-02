@@ -35,10 +35,9 @@ html {
   padding: 0 max(24px, calc((100vw - var(--content-width)) / 2));
   overflow: visible;
   color: var(--color-ink);
-  background: rgb(255 255 255 / 94%);
+  background: #ffffff;
   border-bottom: 1px solid rgb(22 43 54 / 10%);
   box-shadow: 0 8px 30px rgb(22 43 54 / 8%);
-  backdrop-filter: blur(14px);
 }
 
 .home-page .site-header::after {
@@ -1805,6 +1804,16 @@ html {
   width: 42px;
   height: 42px;
   object-fit: contain;
+}
+
+.footer-left li + li {
+  margin-top: 10px;
+}
+
+.footer-left li a,
+.footer-left li .footer-link-disabled {
+  display: inline-block;
+  padding: 2px 0;
 }
 
 @media (max-width: 900px) {
